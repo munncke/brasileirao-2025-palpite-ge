@@ -1,0 +1,142 @@
+[
+  {
+    "casa": "PAL",
+    "fora": "BOT",
+    "palpites": {
+      "casa": [1, 2, 3, 4, 5, 6],
+      "empate": [0, 7],
+      "fora": []
+    },
+    "real": {
+      "resultado": "empate",
+      "gCasa": 0,
+      "gFora": 0
+    }
+  },
+  {
+    "casa": "VAS",
+    "fora": "SAN",
+    "palpites": {
+      "casa": [0, 4, 6, 7],
+      "empate": [1, 2, 3, 5],
+      "fora": []
+    },
+    "real": {
+      "resultado": "casa",
+      "gCasa": 2,
+      "gFora": 1
+    }
+  },
+  {
+    "casa": "SAO",
+    "fora": "SPO",
+    "palpites": {
+      "casa": [0, 1, 2, 3, 4, 5, 6, 7],
+      "empate": [],
+      "fora": []
+    },
+    "real": {
+      "resultado": "empate",
+      "gCasa": 0,
+      "gFora": 0
+    }
+  },
+  {
+    "casa": "BAH",
+    "fora": "COR",
+    "palpites": {
+      "casa": [0, 2, 4, 5, 6],
+      "empate": [1, 3, 7],
+      "fora": []
+    },
+    "real": {
+      "resultado": "empate",
+      "gCasa": 1,
+      "gFora": 1
+    }
+  },
+  {
+    "casa": "CRU",
+    "fora": "MIR",
+    "palpites": {
+      "casa": [0, 1, 2, 4, 5, 6, 7],
+      "empate": [3],
+      "fora": []
+    },
+    "real": {
+      "resultado": "casa",
+      "gCasa": 2,
+      "gFora": 1
+    }
+  },
+  {
+    "casa": "FLA",
+    "fora": "INT",
+    "palpites": {
+      "casa": [0, 1, 2, 3, 4, 5, 7],
+      "empate": [6],
+      "fora": []
+    },
+    "real": {
+      "resultado": "empate",
+      "gCasa": 1,
+      "gFora": 1
+    }
+  },
+  {
+    "casa": "FOR",
+    "fora": "FLU",
+    "palpites": {
+      "casa": [3, 4, 6],
+      "empate": [0, 1, 2, 5, 7],
+      "fora": []
+    },
+    "real": {
+      "resultado": "casa",
+      "gCasa": 2,
+      "gFora": 0
+    }
+  },
+  {
+    "casa": "GRE",
+    "fora": "ATL",
+    "palpites": {
+      "casa": [4, 6],
+      "empate": [1, 2, 5],
+      "fora": [0, 3, 7]
+    },
+    "real": {
+      "resultado": "casa",
+      "gCasa": 2,
+      "gFora": 1
+    }
+  },
+  {
+    "casa": "JUV",
+    "fora": "VIT",
+    "palpites": {
+      "casa": [0, 4, 5, 6],
+      "empate": [1, 3],
+      "fora": [2, 7]
+    },
+    "real": {
+      "resultado": "casa",
+      "gCasa": 2,
+      "gFora": 0
+    }
+  },
+  {
+    "casa": "RED",
+    "fora": "CEA",
+    "palpites": {
+      "casa": [1, 4, 7],
+      "empate": [0, 2, 3, 6],
+      "fora": [5]
+    },
+    "real": {
+      "resultado": "empate",
+      "gCasa": 2,
+      "gFora": 2
+    }
+  }
+]

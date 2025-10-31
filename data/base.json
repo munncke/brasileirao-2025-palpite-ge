@@ -1,0 +1,34 @@
+{
+  "palpitadores": {
+    "0": "Alex Escobar",
+    "1": "André Loffredo",
+    "2": "Felipe Diniz",
+    "3": "Fred Bruno",
+    "4": "Gato Mestre",
+    "5": "Jessica Cescon",
+    "6": "Joanna de Assis",
+    "7": "Tiago Medeiros"
+  },
+  "times": {
+    "RED": "Red Bull Bragantino",
+    "PAL": "Palmeiras",
+    "COR": "Corinthian",
+    "ATL": "Atlético Mineiro",
+    "CRU": "Cruzeiro",
+    "FOR": "Fortaleza",
+    "FLA": "Flamengo",
+    "INT": "Internacional",
+    "SPO": "Sport",
+    "CEA": "Ceará",
+    "BOT": "Botafogo",
+    "MIR": "Mirassol",
+    "SÃO": "São Paulo",
+    "BAH": "Bahia",
+    "GRE": "Grêmio",
+    "JUV": "Juventude",
+    "VAS": "Vasco",
+    "FLU": "Fluminense",
+    "SAN": "Santos",
+    "VIT": "Vitória"
+  }
+}

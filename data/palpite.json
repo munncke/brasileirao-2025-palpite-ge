@@ -1,0 +1,92 @@
+[
+  {
+    "casa": "PAL",
+    "visitante": "BOT",
+    "palpites": {
+      "casa": [1, 2, 3, 4, 5, 6],
+      "empate": [0, 7],
+      "visitante": []
+    }
+  },
+  {
+    "casa": "VAS",
+    "visitante": "SAN",
+    "palpites": {
+      "casa": [0, 4, 6, 7],
+      "empate": [1, 2, 3, 5],
+      "visitante": []
+    }
+  },
+  {
+    "casa": "SAO",
+    "visitante": "SPO",
+    "palpites": {
+      "casa": [0, 1, 2, 3, 4, 5, 6, 7],
+      "empate": [],
+      "visitante": []
+    }
+  },
+  {
+    "casa": "BAH",
+    "visitante": "COR",
+    "palpites": {
+      "casa": [0, 2, 4, 5, 6],
+      "empate": [1, 3, 7],
+      "visitante": []
+    }
+  },
+  {
+    "casa": "CRU",
+    "visitante": "MIR",
+    "palpites": {
+      "casa": [0, 1, 2, 4, 5, 6, 7],
+      "empate": [3],
+      "visitante": []
+    }
+  },
+  {
+    "casa": "FLA",
+    "visitante": "INT",
+    "palpites": {
+      "casa": [0, 1, 2, 3, 4, 5, 7],
+      "empate": [6],
+      "visitante": []
+    }
+  },
+  {
+    "casa": "FOR",
+    "visitante": "FLU",
+    "palpites": {
+      "casa": [3, 4, 6],
+      "empate": [0, 1, 2, 5, 7],
+      "visitante": []
+    }
+  },
+  {
+    "casa": "GRE",
+    "visitante": "ATL",
+    "palpites": {
+      "casa": [4, 6],
+      "empate": [1, 2, 5],
+      "visitante": [0, 3, 7]
+    }
+  },
+  {
+    "casa": "JUV",
+    "visitante": "VIT",
+    "palpites": {
+      "casa": [0, 4, 5, 6],
+      "empate": [1, 3],
+      "visitante": [2, 7]
+    }
+  },
+  {
+    "casa": "RED",
+    "visitante": "CEA",
+    "palpites": {
+      "casa": [1, 4, 7],
+      "empate": [0, 2, 3, 6],
+      "visitante": [5]
+    }
+  }
+]
